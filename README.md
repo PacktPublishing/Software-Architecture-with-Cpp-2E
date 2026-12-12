@@ -235,6 +235,8 @@ In book stores:
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Any New Books (com)**](https://anynewbooks.com/book/?asin=1803243015)
 
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Atlantic Books (com)**](https://atlanticbooks.com/products/software-architecture-with-c-second-edition-designing-robust-c-systems-with-modern-architectural-practices-9781803243016)
+
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Avid Bookshop (com)**](https://www.avidbookshop.com/book/9781803243016)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Barnes & Noble (com)**](https://www.barnesandnoble.com/w/software-architecture-with-c-second-edition-andrey-gavrilin/1149012873)
@@ -407,7 +409,13 @@ In book stores:
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **iMusic (cn)**](https://imusic.com.cn/books/9781803243016/andrey-gavrilin-2025-software-architecture-with-c-book)
 
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **iMusic (com)**](https://imusic.com/books/9781803243016/andrey-gavrilin-2025-software-architecture-with-c-book)
+
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Indigo (ca)**](https://www.indigo.ca/en-ca/software-architecture-with-c-designing-robust-c-systems-with-modern-architectural-practices/4f642cc1-2e6c-3599-a59a-49667b0d7be4.html)
+
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **İthal Kitaplar (com)**](https://www.ithalkitaplar.com/software-architecture-with-c-designing-robust-c-systems-with-modern-architectural-practices-2nd-edition-andrey-gavrilin-adrian-ostrowski-11077)
+
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Jarir Bookstore (com)**](https://www.jarir.com/software-architecture-with-c-second-edition-designing-robust-c-systems-with-modern-architectural-practice-9781803243016.html)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Kinokuniya (com)**](https://united-states.kinokuniya.com/bw/9781803243016)
 
@@ -431,6 +439,8 @@ In book stores:
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Libris (ro)**](https://www.libris.ro/carte-engleza/software-architecture-with-c-second-edition-designing-robust-c-systems-with/45340281)
 
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Libristo (hu)**](https://www.libristo.hu/en/e-book/software-architecture-with-c_50278233)
+
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Libristo (pl)**](https://www.libristo.pl/pl/ksiazka/software-architecture-with-c-second-edition_50252706)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Libristo (ro)**](https://www.libristo.ro/ro/carte/software-architecture-with-c-second-edition_50252706)
@@ -446,6 +456,8 @@ In book stores:
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Magazyn (pl)**](https://helion.magazyn.pl/Software-Architecture-with-C-Designing-Robust-C-Systems-with-Modern-Architectura/e_4ikt_ebook/ksiazka.html)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Manz Webshop (at)**](https://shop.manz.at/shop/products/9781803243016)
+
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Marcin Mazurek (com.pl)**](https://marcinmazurek.com.pl/ksiegarnia/helion/software-architecture-with-c-designing-robust-c-systems-with-modern-architectural-practices-second-edition-e_4ikt_ebook/)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **MBA Bookstore (com)**](https://mbabookstore.com/product/software-architecture-with-c-2d-edition-by-andrey-gavrilin/)
 
@@ -478,6 +490,8 @@ In book stores:
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Northtown Books (com)**](https://www.northtownbooks.com/book/9781803243016)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Oblong Books (com)**](https://oblongbooks.com/book/9781803243016)
+
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Omero.nl (nl)**](https://www.omero.nl/auteurs/g/a/andrey-gavrilin/software-architecture-with-c-second-edition-designing-robust-c-systems-with-modern-architectural-practices/)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **OpenTrolley (co.id)**](https://opentrolley.co.id/book/9781803243016/software-architecture-w-c-)
 
@@ -579,6 +593,8 @@ In book stores:
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Valore (com)**](https://www.valore.com/products/software-architecture-with-c/9781803235059)
 
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Boekhandel Van Piere (nl)**](https://www.vanpiere.nl/a/andrey-gavrilin--adrian-ostrowski--piotr-gaczkowski/software-architecture-with-c---second-edition/9781803243016)
+
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **VitalSource (com)**](https://www.vitalsource.com/en-uk/products/software-architecture-with-c-andrey-gavrilin-v9781803235059)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **VYSN (com)**](https://www.vysn.com/products/software-architecture-with-c-second-edition-designing-robust-c-systems-with-modern-architectural-practices-paperback)
@@ -633,6 +649,8 @@ In libraries of engineering schools:
 
 And in other various resources:
 
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **BIBLIO (pl)**](https://biblio.pl/szczegoly/e_4ikt_ebook/software-architecture-with-c-designing-robust-c-systems-with-modern-architectural-practices-s-andrey-gavrilin-adrian-ostrowski-piotr-gaczkowsk)
+
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Bookshare (org)**](https://www.bookshare.org/browse/book/6924480)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Boston Public Library (com)**](https://bpl.bibliocommons.com/v2/record/S75C9647859)
@@ -643,6 +661,8 @@ And in other various resources:
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Daily City Public Library (com)**](https://dalycity.bibliocommons.com/v2/record/S76C3789522)
 
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Embedinker (com)**](https://lab.embedinker.com/reviews/software-architecture-cplusplus-review/)
+
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **iProgrammer (info)**](https://www.i-programmer.info/book-watch-archive/18609-software-architecture-with-c-2nd-ed-packt.html)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **King County Library System (com)**](https://kcls.bibliocommons.com/v2/record/S82C2640054)
@@ -650,6 +670,8 @@ And in other various resources:
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Meeting C++ (com)**](https://meetingcpp.com/mcpp/books/book.php?hash=76eab09472533d610f2bf930716181978d0c761e)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Naperville Public Library (com)**](https://naperlib.bibliocommons.com/v2/record/S213C3354159)
+
+- [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **NUKAT (org.pl)**](https://katalogi.bn.org.pl/permalink/48OMNIS_NLOP/bje4su/alma9915251839605606)
 
 - [<img src="pics/cardboard-box-svgrepo-com.svg" height="14em;"/> **Pueblo City-County Library (com)**](https://catalog.pueblolibrary.org/GroupedWork/8bf5a25a-ea04-7185-095a-a6556fd9ac94-eng)
 
